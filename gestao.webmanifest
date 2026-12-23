@@ -1,0 +1,12 @@
+{
+  "name": "Nogueira iPhone · Gestão",
+  "short_name": "Nogueira Gestão",
+  "lang": "pt-BR",
+  "id": "/gestao/",
+  "start_url": "/gestao/",
+  "scope": "/gestao/",
+  "display": "standalone",
+  "background_color": "#241814",
+  "theme_color": "#8A5B4B",
+  "icons": [{ "src": "/selo.png", "sizes": "any", "type": "image/png" }]
+}
