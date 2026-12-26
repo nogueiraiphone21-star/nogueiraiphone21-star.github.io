@@ -1,0 +1,1 @@
+const a={pagamento:"Pix, dinheiro, débito e crédito em até 12 vezes.",garantia:"Seminovos com 3 meses e lacrados com 1 ano de garantia da loja, além da garantia legal.",troca:"Traga seu aparelho como parte do pagamento. A avaliação é feita na loja."};export{a as C};
